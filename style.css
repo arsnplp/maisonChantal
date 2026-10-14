@@ -1,6 +1,47 @@
 /* ══════════════════════════════════════════════
    FONTS
 ══════════════════════════════════════════════ */
+/* Montserrat auto-hébergée (RGPD : aucun appel à Google Fonts) */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('assets/fonts/montserrat-latin-300-normal.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('assets/fonts/montserrat-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('assets/fonts/montserrat-latin-600-normal.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('assets/fonts/montserrat-latin-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('assets/fonts/montserrat-latin-800-normal.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 @font-face {
   font-family: 'BrittanySignature';
   src: url('brittany_signature/BrittanySignature.ttf') format('truetype');
@@ -44,6 +85,7 @@
   --band-dark:    #2b1712;
   --gold:         #835a2e;
   --gold-light:   #ae8552;
+  --gold-text:    #6a4925; /* or assombri pour le texte : contraste AA (≥ 4.5:1) */
   --gold-dim:     rgba(131, 90, 46, 0.40);
   --gold-faint:   rgba(131, 90, 46, 0.12);
 
@@ -158,7 +200,7 @@ html {
   transition: color 0.2s;
 }
 .navbar__drawer ul li a:hover {
-  color: var(--gold);
+  color: var(--gold-text);
 }
 .navbar__drawer-close {
   position: absolute;
@@ -166,7 +208,7 @@ html {
   right: 20px;
   background: none;
   border: none;
-  color: var(--gold);
+  color: var(--gold-text);
   font-size: 20px;
   cursor: pointer;
   opacity: 0.7;
@@ -175,7 +217,7 @@ html {
 .navbar__brand {
   font-family: var(--font-script);
   font-size: 36px;
-  color: var(--gold);
+  color: var(--gold-text);
   letter-spacing: 1px;
   line-height: 1;
 }
@@ -194,7 +236,7 @@ html {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.5px;
-  color: rgba(95, 74, 55, 0.78);
+  color: var(--brown); /* contraste AA */
   text-decoration: none;
   text-transform: uppercase;
   transition: color 0.2s;
@@ -278,14 +320,14 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 5px;
-  color: var(--gold);
+  color: var(--gold-text);
   margin-bottom: 4px;
   text-align: center;
   display: block;
 }
 
 .section-label--light {
-  color: var(--gold-light);
+  color: var(--gold-text); /* contraste AA sur fond beige */
 }
 
 /* ══════════════════════════════════════════════
@@ -648,8 +690,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 4px;
-  color: var(--gold);
-  opacity: 0.72;
+  color: var(--gold-text);
   margin-bottom: 8px;
 }
 
@@ -657,7 +698,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 5px;
-  color: var(--gold);
+  color: var(--gold-text);
   margin-bottom: 8px;
 }
 
@@ -688,7 +729,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
   background: var(--cream-mid);
   padding: 0 6px;
   font-size: 14px;
-  color: var(--gold);
+  color: var(--gold-text);
   opacity: 0.6;
 }
 
@@ -703,21 +744,21 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
 
 .hero__bio-text strong {
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .hero__bio-domicile {
   font-size: 11px;
   font-weight: 500;
   line-height: 1.7;
-  color: rgba(95, 74, 55, 0.72);
+  color: var(--brown); /* contraste AA */
   border-top: 1px solid rgba(131, 90, 46, 0.30);
   padding-top: 14px;
   margin-bottom: 0;
 }
 
 .hero__bio-domicile strong {
-  color: var(--gold);
+  color: var(--gold-text);
   font-weight: 700;
 }
 
@@ -736,7 +777,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
 .hero__signature {
   font-family: var(--font-script);
   font-size: 68px;
-  color: var(--gold);
+  color: var(--gold-text);
   line-height: 1;
   letter-spacing: 2px;
 }
@@ -776,7 +817,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
 .info-col__title {
   font-family: var(--font-script);
   font-size: 48px;
-  color: var(--gold);
+  color: var(--gold-text);
   line-height: 1;
   letter-spacing: 1px;
   margin-bottom: 12px;
@@ -813,12 +854,12 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
   font-size: 12px;
   font-weight: 300;
   letter-spacing: 0.8px;
-  color: rgba(95, 74, 55, 0.62);
+  color: var(--brown); /* contraste AA */
   font-style: italic;
 }
 
 .info-hours__val--closed {
-  color: var(--gold);
+  color: var(--gold-text);
   font-style: normal;
   font-weight: 600;
 }
@@ -853,7 +894,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
 }
 
 a.contact-row:hover span:last-child {
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .contact-icon {
@@ -867,7 +908,7 @@ a.contact-row:hover span:last-child {
   background: rgba(131, 90, 46, 0.10);
   font-size: 14px;
   flex-shrink: 0;
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 /* ── Séparateur doré ── */
@@ -886,7 +927,7 @@ a.contact-row:hover span:last-child {
 
 .merged__sep-heart {
   font-size: 16px;
-  color: var(--gold);
+  color: var(--gold-text);
   opacity: 0.5;
 }
 
@@ -899,7 +940,7 @@ a.contact-row:hover span:last-child {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 5px;
-  color: var(--gold);
+  color: var(--gold-text);
   opacity: 0.7;
   margin-bottom: 6px;
 }
@@ -935,7 +976,7 @@ a.contact-row:hover span:last-child {
 }
 
 .check {
-  color: var(--gold);
+  color: var(--gold-text);
   font-size: 13px;
   flex-shrink: 0;
   opacity: 0.8;
@@ -974,7 +1015,7 @@ a.contact-row:hover span:last-child {
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 3px;
-  color: var(--gold);
+  color: var(--gold-text);
   margin-bottom: 4px;
 }
 
@@ -982,11 +1023,11 @@ a.contact-row:hover span:last-child {
   font-size: 13px;
   font-weight: 300;
   line-height: 1.7;
-  color: rgba(95, 74, 55, 0.75);
+  color: var(--brown); /* contraste AA */
 }
 
 .pol-row__text strong {
-  color: var(--gold);
+  color: var(--gold-text);
   font-weight: 600;
 }
 
@@ -994,7 +1035,7 @@ a.contact-row:hover span:last-child {
   font-size: 9px;
   font-weight: 400;
   letter-spacing: 0.8px;
-  color: rgba(95, 74, 55, 0.48);
+  color: var(--brown); /* contraste AA */
   line-height: 1.7;
   font-style: italic;
   text-align: center;
@@ -1033,7 +1074,7 @@ a.contact-row:hover span:last-child {
   font-family: var(--font-script);
   font-size: clamp(34px, 5vw, 52px);
   font-weight: 400;
-  color: var(--gold);
+  color: var(--gold-text);
   line-height: 1.1;
   letter-spacing: 0.5px;
   margin-bottom: 16px;
@@ -1043,7 +1084,7 @@ a.contact-row:hover span:last-child {
   font-size: 13px;
   font-weight: 300;
   line-height: 1.85;
-  color: rgba(95, 74, 55, 0.82);
+  color: var(--brown); /* contraste AA */
   margin-bottom: 14px;
 }
 
@@ -1104,7 +1145,7 @@ a.contact-row:hover span:last-child {
 .arch-desc {
   font-size: 9px;
   font-weight: 300;
-  color: rgba(95, 74, 55, 0.65);
+  color: var(--brown); /* contraste AA */
   line-height: 1.7;
   letter-spacing: 0.5px;
   margin-bottom: 12px;
@@ -1113,13 +1154,13 @@ a.contact-row:hover span:last-child {
 .arch-price {
   font-size: 15px;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .arch-price__alt {
   font-size: 9px;
   font-weight: 400;
-  color: rgba(95, 74, 55, 0.55);
+  color: var(--brown); /* contraste AA */
   letter-spacing: 0.3px;
 }
 
@@ -1264,7 +1305,7 @@ a.contact-row:hover span:last-child {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 4px;
-  color: var(--gold);
+  color: var(--gold-text);
   opacity: 0.85;
   margin-bottom: 6px;
 }
@@ -1288,7 +1329,7 @@ a.contact-row:hover span:last-child {
   font-weight: 700;
   letter-spacing: 2.5px;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-text);
   opacity: 0.85;
   margin: 22px 0 6px;
 }
@@ -1323,7 +1364,7 @@ a.contact-row:hover span:last-child {
 .pdetail__item-price {
   font-size: 14px;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-text);
   white-space: nowrap;
 }
 
@@ -1340,7 +1381,7 @@ a.contact-row:hover span:last-child {
   font-size: 12.5px;
   font-weight: 300;
   line-height: 1.7;
-  color: rgba(95, 74, 55, 0.78);
+  color: var(--brown); /* contraste AA */
   margin-top: 5px;
 }
 
@@ -1400,7 +1441,7 @@ a.contact-row:hover span:last-child {
   font-size: 14px;
   font-weight: 300;
   line-height: 1.9;
-  color: rgba(95, 74, 55, 0.85);
+  color: var(--brown); /* contraste AA */
   max-width: 460px;
   margin-bottom: 20px;
 }
@@ -1444,7 +1485,7 @@ a.contact-row:hover span:last-child {
   font-size: 14px;
   font-weight: 300;
   line-height: 1.9;
-  color: rgba(95, 74, 55, 0.85);
+  color: var(--brown); /* contraste AA */
   max-width: 480px;
   margin-bottom: 20px;
 }
@@ -1504,8 +1545,7 @@ a.contact-row:hover span:last-child {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 3px;
-  color: var(--gold);
-  opacity: 0.8;
+  color: var(--gold-text);
   margin-bottom: 12px;
   text-transform: uppercase;
 }
@@ -1514,7 +1554,7 @@ a.contact-row:hover span:last-child {
   font-size: 13px;
   font-weight: 300;
   line-height: 1.85;
-  color: rgba(95,74,55,0.75);
+  color: var(--brown); /* contraste AA */
 }
 
 .avantapres__para strong {
@@ -1527,7 +1567,7 @@ a.contact-row:hover span:last-child {
   font-size: 10.5px;
   font-weight: 600;
   letter-spacing: 1px;
-  color: var(--gold);
+  color: var(--gold-text);
   font-style: italic;
 }
 
@@ -1688,7 +1728,7 @@ a.contact-row:hover span:last-child {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.5px;
-  color: var(--gold);
+  color: var(--gold-text);
   text-transform: uppercase;
   font-style: normal;
 }
@@ -1718,7 +1758,7 @@ a.contact-row:hover span:last-child {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 5px;
-  color: var(--gold);
+  color: var(--gold-text);
   margin-bottom: 10px;
   display: block;
   opacity: 0.85;
@@ -1738,7 +1778,7 @@ a.contact-row:hover span:last-child {
   font-size: 13px;
   font-weight: 300;
   line-height: 1.75;
-  color: rgba(95,74,55,0.68);
+  color: var(--brown); /* contraste AA */
   max-width: 520px;
 }
 
@@ -1788,7 +1828,7 @@ a.contact-row:hover span:last-child {
   font-size: 13px;
   font-weight: 300;
   line-height: 1.85;
-  color: rgba(95,74,55,0.78);
+  color: var(--brown); /* contraste AA */
 }
 
 /* ══════════════════════════════════════════════
@@ -1803,7 +1843,7 @@ a.contact-row:hover span:last-child {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 5px;
-  color: var(--gold);
+  color: var(--gold-text);
   margin-bottom: 8px;
   display: block;
 }
@@ -1836,14 +1876,14 @@ a.contact-row:hover span:last-child {
   font-size: 14px;
   font-weight: 300;
   line-height: 1.9;
-  color: rgba(95, 74, 55, 0.85);
+  color: var(--brown); /* contraste AA */
   max-width: none;
   margin-bottom: 20px;
 }
 
 .produits__para strong {
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .produits__photo {
@@ -1901,7 +1941,7 @@ a.contact-row:hover span:last-child {
   font-size: 12px;
   font-weight: 300;
   line-height: 1.85;
-  color: rgba(95,74,55,0.72);
+  color: var(--brown); /* contraste AA */
 }
 
 /* ══════════════════════════════════════════════
@@ -1989,13 +2029,13 @@ a.contact-row:hover span:last-child {
   font-family: 'Montserrat', sans-serif;
   font-size: 18px;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-text);
   letter-spacing: 0;
 }
 
 .review__stars {
   font-size: 15px;
-  color: var(--gold);
+  color: var(--gold-text);
   letter-spacing: 2px;
 }
 
@@ -2007,7 +2047,7 @@ a.contact-row:hover span:last-child {
   font-family: var(--font-body);
   font-size: 10px;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-text);
   letter-spacing: 0.5px;
   margin-top: 3px;
 }
@@ -2021,7 +2061,7 @@ a.contact-row:hover span:last-child {
   font-weight: 300;
   line-height: 1.88;
   letter-spacing: 0.35px;
-  color: rgba(95, 74, 55, 0.82);
+  color: var(--brown); /* contraste AA */
   font-style: italic;
 }
 
@@ -2041,8 +2081,7 @@ a.contact-row:hover span:last-child {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 5px;
-  color: var(--gold);
-  opacity: 0.7;
+  color: var(--gold-text);
   margin-bottom: 6px;
   text-transform: uppercase;
 }
@@ -2154,7 +2193,7 @@ a.contact-row:hover span:last-child {
   margin-top: 28px;
   padding: 14px 32px;
   background: var(--brown);
-  color: var(--gold-light);
+  color: #d4bea2; /* or éclairci : contraste AA sur fond brun */
   font-family: var(--font-body);
   font-size: 10px;
   font-weight: 700;
@@ -2174,7 +2213,7 @@ a.contact-row:hover span:last-child {
 
 .btn-rdv--light {
   background: var(--gold-light);
-  color: var(--brown);
+  color: var(--band-dark); /* contraste AA sur fond or */
   border-color: transparent;
   margin-top: 44px;
 }
@@ -2216,8 +2255,7 @@ a.contact-row:hover span:last-child {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 4px;
-  color: var(--gold);
-  opacity: 0.85;
+  color: var(--gold-text);
   margin-bottom: 16px;
   text-transform: uppercase;
 }
@@ -2236,7 +2274,7 @@ a.contact-row:hover span:last-child {
   font-size: 12px;
   font-weight: 300;
   line-height: 1.9;
-  color: rgba(95, 74, 55, 0.75);
+  color: var(--brown); /* contraste AA */
   margin-bottom: 48px;
   letter-spacing: 0.3px;
 }
@@ -2272,12 +2310,12 @@ a.contact-row:hover span:last-child {
 .rdv__note {
   font-size: 10px;
   font-weight: 300;
-  color: rgba(95, 74, 55, 0.60);
+  color: var(--brown); /* contraste AA */
   letter-spacing: 0.5px;
 }
 
 .rdv__note a {
-  color: var(--gold);
+  color: var(--gold-text);
   text-decoration: none;
   font-weight: 600;
 }
@@ -2308,7 +2346,7 @@ a.contact-row:hover span:last-child {
   font-size: 8.5px;
   font-weight: 700;
   letter-spacing: 3.5px;
-  color: rgba(95, 74, 55, 0.62);
+  color: var(--brown); /* contraste AA */
   margin-bottom: 16px;
   text-transform: uppercase;
 }
@@ -2317,12 +2355,13 @@ a.contact-row:hover span:last-child {
   font-size: 12px;
   font-weight: 400;
   letter-spacing: 1.5px;
-  color: rgba(95, 74, 55, 0.72);
+  color: var(--brown); /* contraste AA */
 }
 
 .footer__copy a {
   color: var(--brown) !important;
-  text-decoration: none !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px;
 }
 
 .footer__copy a:hover {
@@ -2333,12 +2372,13 @@ a.contact-row:hover span:last-child {
   margin-top: 6px;
   font-size: 12px;
   letter-spacing: 1.5px;
-  color: rgba(95, 74, 55, 0.72);
+  color: var(--brown); /* contraste AA */
 }
 
 .footer__credit a {
   color: var(--brown) !important;
-  text-decoration: none !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px;
   transition: color 0.2s;
 }
 
