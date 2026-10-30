@@ -360,7 +360,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
 
 .hsplit__bigtitle-l1 {
   display: block;
-  font-size: clamp(90px, 10.5vw, 168px);
+  font-size: min(clamp(90px, 10.5vw, 168px), 16vh);
   color: #f2e8d7;
 }
 
@@ -370,7 +370,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
 
 .hsplit__bigtitle-l2 {
   display: block;
-  font-size: clamp(46px, 5vw, 82px);
+  font-size: min(clamp(46px, 5vw, 82px), 7.5vh);
   margin-top: 6px;
   color: #f2e8d7;
 }
@@ -384,6 +384,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 28px;
   padding: 140px 44px 40px;
 }
 
@@ -395,7 +396,7 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
   text-transform: uppercase;
   line-height: 1.9;
   color: rgba(255,255,255,0.78);
-  margin-top: 250px;
+  margin-top: clamp(170px, calc(100vh - 640px), 250px);
 }
 
 .hsplit__cta {
@@ -425,6 +426,8 @@ body.pdetail-locked { overflow: hidden; height: 100%; }
   display: block;
   width: 224px;
   height: 168px;
+  flex: 0 1 168px;
+  min-height: 96px;
   border-radius: 4px;
   overflow: hidden;
   text-decoration: none;
